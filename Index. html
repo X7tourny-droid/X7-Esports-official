@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X7 ESPORTS</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      text-align: center; 
+      background: #0d0d0d; 
+      color: white; 
+      margin: 0; 
+      padding: 0; 
+    }
+    header {
+      padding: 20px;
+      background: #111;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .content {
+      margin: 40px auto;
+      max-width: 700px;
+    }
+    .form-box {
+      background: #1a1a1a;
+      padding: 20px;
+      margin: 30px auto;
+      border-radius: 10px;
+      max-width: 500px;
+      box-shadow: 0px 0px 10px #00ffcc;
+    }
+    input, button {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    input {
+      background: #333;
+      color: white;
+    }
+    button {
+      background: #00ffcc;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 10px;
+      background: #111;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>🔥 X7 ESPORTS ORGANIZATION 🔥</header>
+  
+  <div class="content">
+    <h2>Welcome to X7 Esports</h2>
+    <p>
+      X7 Esports is a professional gaming and tournament organization 
+      dedicated to creating competitive opportunities for gamers.
+    </p>
+
+    <!-- Registration Form -->
+    <div class="form-box">
+      <h3>🎮 Tournament Registration</h3>
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="text" name="playerName" placeholder="Player Name" required>
+        <input type="text" name="teamName" placeholder="Team Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="text" name="ign" placeholder="In-Game Name (IGN)" required>
+        <button type="submit">Register Now</button>
+      </form>
+    </div>
+
+  </div>
+  
+  <footer>
+    © 2025 X7 Esports | All Rights Reserved
+  </footer>
+</body>
+</html>
